@@ -174,3 +174,4 @@ venv.bak/
 autotest_result_*_junit.xml
 .python-version
 venv-ardupilot/
+venv-ardupilot/
