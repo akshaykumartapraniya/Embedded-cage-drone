@@ -1,0 +1,184 @@
+[0mSetting top to                           :[0m [32m/home/akshay/Desktop/es/ardupilot[0m 
+[0mSetting out to                           :[0m [32m/home/akshay/Desktop/es/ardupilot/build[0m 
+[0mAutoconfiguration                        :[0m [32menabled[0m 
+[0mChecking for program 'python'            :[0m [32m/home/akshay/Desktop/es/ardupilot/venv-ardupilot/bin/python3[0m 
+[0mChecking for python version >= 3.8.0     :[0m [32m3.12.3[0m 
+[0mSetting board to                         :[0m [32msitl[0m 
+Processing /home/akshay/Desktop/es/ardupilot/libraries/AP_HAL_SITL/hwdef/sitl/hwdef.dat
+Writing hwdef setup in /home/akshay/Desktop/es/ardupilot/build/sitl/hwdef.h
+[0mUsing toolchain                          :[0m [32mnative[0m 
+[0mChecking for 'g++' (C++ compiler)        :[0m [32m/usr/bin/g++[0m 
+[0mChecking for 'gcc' (C compiler)          :[0m [32m/usr/bin/gcc[0m 
+[0mChecking for c flags '-MMD'              :[0m [32myes[0m 
+[0mChecking for cxx flags '-MMD'            :[0m [32myes[0m 
+[0mCXX Compiler                             :[0m [32mg++ 13.3.0[0m 
+[0mChecking for need to link with librt     :[0m [32mnot necessary[0m 
+[0mChecking for feenableexcept              :[0m [32myes[0m 
+[0mEnabling -Werror                         :[0m [32mno[0m 
+[0mEnabled OpenDroneID                      :[0m [33mno[0m 
+[0mEnabled firmware ID checking             :[0m [33mno[0m 
+[0mGPS Debug Logging                        :[0m [33mno[0m 
+[0mEnabled custom controller                :[0m [32myes[0m 
+[0mChecking for HAVE_CMATH_ISFINITE         :[0m [32myes[0m 
+[0mChecking for HAVE_CMATH_ISINF            :[0m [32myes[0m 
+[0mChecking for HAVE_CMATH_ISNAN            :[0m [32myes[0m 
+[0mChecking for NEED_CMATH_ISFINITE_STD_NAMESPACE :[0m [32myes[0m 
+[0mChecking for NEED_CMATH_ISINF_STD_NAMESPACE    :[0m [32myes[0m 
+[0mChecking for NEED_CMATH_ISNAN_STD_NAMESPACE    :[0m [32myes[0m 
+[0mChecking for header endian.h                   :[0m [32myes[0m 
+[0mChecking for header byteswap.h                 :[0m [32myes[0m 
+[0mChecking for HAVE_MEMRCHR                      :[0m [32myes[0m 
+[0mConfigured VSCode Intellisense:                :[0m [33mno[0m 
+[0mDC_DSDL compiler in                            :[0m [32m/home/akshay/Desktop/es/ardupilot/modules/DroneCAN/dronecan_dsdlc[0m 
+[0mSource is git repository                       :[0m [32myes[0m 
+[0mUpdate submodules                              :[0m [32myes[0m 
+[0mChecking for program 'git'                     :[0m [32m/usr/bin/git[0m 
+[0mLittlefs                                       :[0m [33mdisabled[0m 
+[0mChecking for program 'size'                    :[0m [32m/usr/bin/size[0m 
+[0mBenchmarks                                     :[0m [33mdisabled[0m 
+[0mUnit tests                                     :[0m [32menabled[0m 
+[0mScripting                                      :[0m [32mmaybe[0m 
+[0mScripting runtime checks                       :[0m [32menabled[0m 
+[0mDebug build                                    :[0m [33mdisabled[0m 
+[0mCoverage build                                 :[0m [33mdisabled[0m 
+[0mConsistent build                               :[0m [33mdisabled[0m 
+[0mForce 32-bit build                             :[0m [33mdisabled[0m 
+[0mChecking for program 'rsync'                   :[0m [32m/usr/bin/rsync[0m 
+Removing target_list file /home/akshay/Desktop/es/ardupilot/build/sitl/target_list
+'configure' finished successfully (0.894s)
+Waf: Entering directory `/home/akshay/Desktop/es/ardupilot/build/sitl'
+Embedding file locations.txt:Tools/autotest/locations.txt
+Embedding file models/Callisto.json:Tools/autotest/models/Callisto.json
+Embedding file models/freestyle.json:Tools/autotest/models/freestyle.json
+Embedding file models/plane-3d.parm:Tools/autotest/models/plane-3d.parm
+Embedding file models/plane.parm:Tools/autotest/models/plane.parm
+Embedding file models/skywalker_2013.json:Tools/autotest/models/skywalker_2013.json
+Embedding file models/xplane_heli.json:Tools/autotest/models/xplane_heli.json
+Embedding file models/xplane_plane.json:Tools/autotest/models/xplane_plane.json
+No target_list file found, creating
+Generating compile_commands.json
+Build commands will be stored in build/sitl/compile_commands.json
+Generating compile_commands.json
+Build commands will be stored in build/sitl/compile_commands.json
+[1400/1401] Linking build/sitl/bin/arducopter
+[1401/1401] checking symbols build/sitl/bin/arducopter
+Waf: Leaving directory `/home/akshay/Desktop/es/ardupilot/build/sitl'
+
+BUILD SUMMARY
+Build directory: /home/akshay/Desktop/es/ardupilot/build/sitl
+Target          Text (B)  Data (B)  BSS (B)  Total Flash Used (B)  Free Flash (B)  External Flash Used (B)
+----------------------------------------------------------------------------------------------------------
+bin/arducopter   4323237    206301   223776               4529538  Not Applicable  Not Applicable         
+
+'build' finished successfully (1.515s)
+RiTW: Starting ArduCopter : /home/akshay/Desktop/es/ardupilot/build/sitl/bin/arducopter --model + --speedup 1 --slave 0 --defaults Tools/autotest/default_params/copter.parm --sim-address=127.0.0.1 -I0
+Connect tcp:127.0.0.1:5760 source_system=255
+Failed to load module: No module named 'adsb'. Use 'set moddebug 3' in the MAVProxy console to enable traceback
+Failed to load module: No module named 'console'. Use 'set moddebug 3' in the MAVProxy console to enable traceback
+Failed to load module: No module named 'map'. Use 'set moddebug 3' in the MAVProxy console to enable traceback
+Log Directory: 
+Telemetry log: mav.tlog
+Waiting for heartbeat from tcp:127.0.0.1:5760
+MAV> AP: RCInput: decoding UDP (Pulses)
+AP: Calibrating barometer
+Detected vehicle 1:1 on link 0
+online system 1
+STABILIZE> Mode STABILIZE
+AP: ArduCopter V4.8.0-dev (8aaa8be1)
+AP: a1a1bd1cc16948549f1e77206dd9e413
+AP: Frame: QUAD/PLUS
+Received 1368 parameters (ftp)
+Saved 1368 parameters to mav.parm
+AP: Barometer 1 calibration complete
+AP: Barometer 2 calibration complete
+Init Gyro**
+AP: ArduPilot Ready
+AP: AHRS: DCM active
+AP: RC7: SaveWaypoint LOW
+AP: EKF3 IMU0 initialised
+AP: EKF3 IMU1 initialised
+AP: AHRS: EKF3 active
+AP: EKF3 IMU1 tilt alignment complete
+AP: EKF3 IMU0 tilt alignment complete
+AP: EKF3 IMU1 MAG0 initial yaw alignment complete
+AP: EKF3 IMU0 MAG0 initial yaw alignment complete
+AP: GPS 1: probing for u-blox at 230400 baud
+AP: GPS 1: detected u-blox
+fence present
+Flight battery 100 percent
+AP: EKF3 IMU1 origin set
+AP: Field Elevation Set: 584m
+AP: EKF3 IMU0 origin set
+AP: EKF3 IMU0 is using GPS
+AP: EKF3 IMU1 is using GPS
+Flight battery 100 percent
+STABILIZE> STABILIZE> Got COMMAND_ACK: COMPONENT_ARM_DISARM: ACCEPTED
+AP: Arming motors
+ARMED
+Arming checks disabled
+AP: EKF3 IMU0 MAG0 in-flight yaw alignment complete
+AP: EKF3 IMU1 MAG0 in-flight yaw alignment complete
+height 15
+height 25
+height 35
+height 45
+height 55
+height 65
+height 75
+Flight battery 90 percent
+height 86
+height 96
+height 106
+height 116
+height 126
+height 136
+height 146
+height 156
+height 166
+height 177
+height 187
+height 197
+height 207
+height 217
+Flight battery 80 percent
+height 227
+height 237
+height 247
+height 257
+height 268
+height 278
+height 288
+height 298
+STABILIZE> height 308
+height 318
+height 329
+height 339
+height 349
+Flight battery 60 percent
+height 359
+height 369
+height 380
+height 390
+height 400
+height 410
+height 420
+height 431
+height 441
+height 451
+height 461
+height 472
+height 482
+Flight battery 40 percent
+height 492
+height 502
+height 513
+height 523
+height 533
+height 543
+height 554
+height 564
+height 574
+height 585
+height 595
+height 605
+height 616

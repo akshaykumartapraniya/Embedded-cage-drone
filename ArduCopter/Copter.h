@@ -751,7 +751,7 @@ private:
     // endif AP_INERTIALSENSOR_FAST_SAMPLE_WINDOW_ENABLED
 
 #if AC_CUSTOMCONTROL_MULTI_ENABLED
-    void run_custom_controller() { custom_control.update(); }
+    void run_custom_controller();
 #endif
 
     // avoidance.cpp
